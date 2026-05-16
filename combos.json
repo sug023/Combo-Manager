@@ -1,0 +1,77 @@
+{
+  "games": {
+    "Mortal kombat 1": {
+      "characters": {
+        "unknown_fighter": {
+          "combo_categories": {
+            "starters": {
+              "combos": [
+                "↓ + 1 ~ DF + 1",
+                "→ + 1 ~ BF + 2",
+                "→ + 2 + 3 ~ BF + 4"
+              ]
+            },
+            "bnbs": {
+              "combos": [
+                "→23, 4 ~ DF + 3, J 233 ~ DB + 4",
+                "↓ + 1 ~ DF + 3, J 233 ~ DB + 4",
+                "↓ + 1 ~ DF + 3, →23 ~ BF + 4",
+                "→23 ~ DF + 3, J 12 ~ DB + 4"
+              ]
+            },
+            "setups": {
+              "combos": [
+                "→ + 2 + 3 ~ DU + 4",
+                "↓ + 1 ~ DF + 3, →23 ~ DU + 4",
+                "←23 ~ DF + 3, DASH, 2 ~ DF3F, J 233 ~ DB + 4"
+              ]
+            },
+            "loops": {
+              "combos": [
+                "→23, →23, →23 ~ BF + 4",
+                "↓1 BK, ↓1 BK, ←23 ~ DF + 3, →23, J 233 ~ DB + 4",
+                "→23, →23, 4 ~ DF3, J 233 ~ DB + 4"
+              ]
+            },
+            "mixups": {
+              "combos": [
+                "←13 UP+K, J 233 ~ DB + 4",
+                "←F+K, DASH, ↓1 ~ DF + 3, J 233 ~ DB + 4",
+                "←13 K, 4 ~ DF3, J 233 ~ DB + 4",
+                "←F+K, →23, 4 ~ DF3, J 233 ~ DB + 4"
+              ]
+            },
+            "kameo_routes": {
+              "combos": [
+                "↓11 UP+K, ↓1 ~ DF + 3, J 233 ~ DB + 4",
+                "↓11 UP+K, J 233 ~ DB + 4"
+              ]
+            },
+            "air_confirms": {
+              "combos": [
+                "AIR J 233 ~ BF + 4"
+              ]
+            },
+            "corner": {
+              "combos": [
+                "114, D1 ~ F3, J 233 ~ DB + 4",
+                "114, D1 ~ F3, 4 ~ DF3F, J 233 ~ DB + 4",
+                "↓1 ~ DF3F, →23, 4 ~ DF3, J 233 ~ DB + 4",
+                "→23, →23, 4 ~ DF3, J 233 ~ DB + 4"
+              ]
+            },
+            "fatal_blow": {
+              "combos": [
+                "←23 ~ FB",
+                "→23, →23, →23 ~ FB",
+                "→1 ~ DF3 EX, →23, →23 ~ FB",
+                "114, D1 ~ F3, →23 ~ FB",
+                "→23, →23, 4 ~ DF3, →23 ~ FB"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
